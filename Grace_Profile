@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Falabi Opuere Grace | Shopify Dev Degree Portfolio</title>
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #5b21b6;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #334155;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Inter, system-ui, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      max-width: 850px;
+      margin: auto;
+      opacity: 0.95;
+    }
+
+    header a {
+      color: #e9d5ff;
+      text-decoration: underline;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 3rem 1.5rem;
+    }
+
+    h2 {
+      color: var(--primary);
+      margin-bottom: 1.2rem;
+      border-left: 5px solid var(--accent);
+      padding-left: 0.75rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1.8rem;
+      border-radius: 14px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+      margin-bottom: 1.5rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #ede9fe;
+      color: var(--accent);
+      padding: 0.35rem 0.75rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      margin: 0.2rem;
+    }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Falabi Opuere Grace</h1>
+  <p>
+    Aspiring Software Engineer | Data Analyst | Shopify Dev Degree Applicant<br><br>
+    I am transitioning into software engineering with a strong foundation in
+    data analysis, Python programming, and problem-solving. My goal is to build
+    scalable, user-focused software while learning from world-class engineers
+    through Shopify’s Dev Degree.
+  </p>
+  <br>
+  <p>
+    📍 Ogun State, Nigeria |
+    ✉️ fopuere@gmail.com |
+    🔗 <a href="https://linkedin.com/in/grace-opuere-falabi/" target="_blank">LinkedIn</a> |
+    💻 <a href="https://github.com/opuere" target="_blank">GitHub</a>
+  </p>
+</header>
+
+<!-- WHY SOFTWARE ENGINEERING -->
+<section>
+  <h2>Why Software Engineering</h2>
+  <div class="card">
+    My journey started in data analysis, where I enjoyed breaking down problems,
+    writing Python scripts, and automating insights. Over time, I became deeply
+    interested in how software systems are designed, built, and scaled.
+    <br><br>
+    I am pursuing software engineering to move beyond analysis into building
+    reliable, impactful products. Shopify’s Dev Degree uniquely aligns with my
+    learning style—combining academic rigor, real-world engineering work, and
+    mentorship.
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section>
+  <h2>Technical Foundations</h2>
+  <div class="card">
+    <span class="tag">Python</span>
+    <span class="tag">SQL</span>
+    <span class="tag">HTML</span>
+    <span class="tag">CSS</span>
+    <span class="tag">Git & GitHub</span>
+    <span class="tag">Data Structures (Basics)</span>
+    <span class="tag">Problem Solving</span>
+    <span class="tag">Power BI</span>
+    <span class="tag">Tableau</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+  <h2>Selected Projects</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Student Performance Analytics Dashboard</h3>
+      <p><strong>Problem:</strong> Educators lacked clear visibility into student performance.</p>
+      <p><strong>Tools:</strong> Power BI, Excel</p>
+      <ul>
+        <li>Cleaned and modeled raw student datasets</li>
+        <li>Built interactive dashboards for trends and KPIs</li>
+        <li><strong>Impact:</strong> Reduced manual reporting and improved decision-making</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Customer Behavior Analysis with Python</h3>
+      <p><strong>Problem:</strong> Understanding purchasing behavior was time-consuming.</p>
+      <p><strong>Tools:</strong> Python, Pandas, NumPy, Matplotlib</p>
+      <ul>
+        <li>Performed exploratory data analysis</li>
+        <li>Identified key purchasing patterns</li>
+        <li><strong>Impact:</strong> Supported targeted customer engagement strategies</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Predictive Modeling for Business KPIs</h3>
+      <p><strong>Problem:</strong> Business KPIs lacked forward-looking insights.</p>
+      <p><strong>Tools:</strong> Python, Scikit-learn</p>
+      <ul>
+        <li>Built predictive models for forecasting</li>
+        <li>Analyzed feature importance</li>
+        <li><strong>Impact:</strong> Improved strategic planning</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section>
+  <h2>Experience & Teaching</h2>
+  <div class="card">
+    <ul>
+      <li>5+ years in data analysis and business intelligence</li>
+      <li>Facilitated hands-on Python, Power BI, and analytics training</li>
+      <li>Collaborated with cross-functional teams</li>
+      <li>Strong technical communication and documentation skills</li>
+    </ul>
+  </div>
+</section>
+
+<!-- LEARNING MINDSET -->
+<section>
+  <h2>Learning Mindset</h2>
+  <div class="card">
+    I actively improve my skills through structured learning, projects, and
+    feedback. I am comfortable learning new technologies, asking questions,
+    and iterating on solutions—qualities I believe are essential for success
+    in Shopify’s Dev Degree and beyond.
+  </div>
+</section>
+
+<footer>
+  © 2026 | Falabi Opuere Grace | Shopify Dev Degree Portfolio
+</footer>
+
+</body>
+</html>
